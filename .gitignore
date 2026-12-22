@@ -1,0 +1,9 @@
+.env
+.env.*
+.dev.vars*
+.cache/
+.wrangler/
+node_modules/
+.DS_Store
+# Exported films and upload copy
+youtube/

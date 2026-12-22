@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Max Qian 的 2026 星轨</title>
+<meta name="description" content="把一整年的 GitHub 提交，曝光成一张星轨。输入用户名，看看谁的夜空都行。">
+<meta name="theme-color" content="#141f57">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Max Qian 的 2026 星轨">
+<meta property="og:description" content="把一整年的 GitHub 提交，曝光成一张星轨。">
+<meta property="og:image" content="https://2026.cognia.cn/og.jpg">
+<meta property="og:url" content="https://2026.cognia.cn/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/smiley.woff2?v=9e0e9928" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body class="loading">
+<canvas id="sky" aria-hidden="true"></canvas>
+<div id="meteors" aria-hidden="true"></div>
+<div id="dial" aria-hidden="true"></div>
+<div id="ridge" aria-hidden="true">
+  <svg viewBox="0 0 1000 100" preserveAspectRatio="none">
+    <defs>
+      <linearGradient id="g-far" x1="0" y1="0" x2="0" y2="1"><stop class="far-a" offset="0"/><stop class="far-b" offset=".62"/></linearGradient>
+      <linearGradient id="g-near" x1="0" y1="0" x2="0" y2="1"><stop class="near-a" offset="0"/><stop class="near-b" offset=".5"/></linearGradient>
+    </defs>
+    <path id="far"/><path id="far-rim" class="rim"/><path id="near"/><path id="near-rim" class="rim"/>
+  </svg>
+  <div id="months"></div>
+  <div id="marker"><span></span></div>
+</div>
+<header>
+  <a id="who" href="/">2026 星轨</a>
+  <p id="counter" aria-hidden="true"></p>
+  <button id="play" type="button" hidden>自动播放</button>
+</header>
+<div id="loader" role="status"><p>正在打开快门</p></div>
+<main></main>
+<noscript>这张星轨需要 JavaScript 才能显示。</noscript>
+<script type="module" src="/app.js"></script>
+</body>
+</html>

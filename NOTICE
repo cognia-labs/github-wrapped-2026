@@ -1,0 +1,24 @@
+GitHub Wrapped 2026
+Copyright (C) 2026 Max Qian and Cognia Labs contributors
+
+This project is licensed under the GNU Affero General Public License v3.0; see
+LICENSE. The following third-party files keep their own licences.
+
+public/fonts/smiley.woff2
+  A subset of Smiley Sans 2.0.1 (atelierAnchor), SIL Open Font License 1.1.
+  The reserved font name has been removed from the subset.
+  Source: https://github.com/atelier-anchor/smiley-sans
+  Licence: licenses/SmileySans-OFL.txt
+
+public/fonts/noto.woff2
+  A subset of Noto Sans SC (Adobe, Google), SIL Open Font License 1.1.
+  Source: https://github.com/google/fonts/tree/main/ofl/notosanssc
+  Licence: licenses/NotoSansSC-OFL.txt
+
+public/vendor/mux.js
+  The MP4 export parts of mediabunny 1.66.8, bundled and minified without other
+  changes, Mozilla Public License 2.0.
+  Source: https://github.com/Vanilagy/mediabunny/tree/v1.66.8
+  Licence: licenses/mediabunny-MPL-2.0.txt
+
+GitHub is a trademark of GitHub, Inc. This project is not affiliated with it.
